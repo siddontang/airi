@@ -1,0 +1,33 @@
+{
+  "name": "@proj-airi/memory-tidb",
+  "type": "module",
+  "version": "0.9.0-alpha.1",
+  "description": "TiDB Cloud memory driver for Project AIRI — drop-in replacement for memory-pgvector with native vector search",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "drizzle"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.45.1",
+    "mysql2": "^3.11.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  },
+  "peerDependencies": {
+    "@guiiai/logg": "*",
+    "@proj-airi/server-sdk": "*"
+  },
+  "peerDependenciesMeta": {
+    "@guiiai/logg": { "optional": true },
+    "@proj-airi/server-sdk": { "optional": true }
+  }
+}
